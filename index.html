@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savannah Fence Pros - Fence Installation - Savannah, GA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Source Sans 3', sans-serif;
+            color: #1a1a1a;
+            line-height: 1.6;
+            background-color: #1a1008;
+            color: #e8dcc8;
+        }
+
+        .demo-banner {
+            background-color: #ff6b35;
+            color: white;
+            text-align: center;
+            padding: 12px 20px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .demo-banner a {
+            color: white;
+            text-decoration: underline;
+        }
+
+        header {
+            background: #2a1f15;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+            border-bottom: 3px solid #c8913a;
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Fjalla One', sans-serif;
+            font-size: 24px;
+            font-weight: 400;
+            color: #c8913a;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        nav a {
+            color: #e8dcc8;
+            text-decoration: none;
+            margin-left: 30px;
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #c8913a;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #3a2416 0%, #1a1008 100%);
+            color: #e8dcc8;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-family: 'Fjalla One', sans-serif;
+            font-size: 56px;
+            font-weight: 400;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background-color: #c8913a;
+            color: white;
+            padding: 12px 28px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 30px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+
+        .cta-button {
+            background-color: #c8913a;
+            color: white;
+            padding: 16px 40px;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            font-family: 'Fjalla One', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .cta-button:hover {
+            background-color: #a87c2f;
+        }
+
+        .trust-bar {
+            background-color: #2a1f15;
+            padding: 30px 20px;
+            text-align: center;
+            border-bottom: 1px solid #3a2f20;
+        }
+
+        .trust-bar-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+        }
+
+        .trust-item {
+            font-size: 14px;
+            font-weight: 700;
+            color: #c8913a;
+        }
+
+        .trust-item-label {
+            display: block;
+            color: #999;
+            font-size: 12px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 8px;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        section h2 {
+            font-family: 'Fjalla One', sans-serif;
+            font-size: 42px;
+            font-weight: 400;
+            margin-bottom: 40px;
+            text-align: center;
+            color: #c8913a;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .fence-types-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .fence-card {
+            background: #2a1f15;
+            padding: 30px;
+            border-radius: 4px;
+            border: 2px solid #c8913a;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(200, 145, 58, 0.15);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .fence-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(200, 145, 58, 0.25);
+        }
+
+        .fence-card h3 {
+            font-family: 'Fjalla One', sans-serif;
+            font-size: 20px;
+            margin-bottom: 10px;
+            color: #c8913a;
+            font-weight: 400;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .fence-card p {
+            color: #bbb;
+            font-size: 14px;
+        }
+
+        .process-section {
+            background: #2a1f15;
+            padding: 60px 20px;
+            border-top: 2px solid #c8913a;
+            border-bottom: 2px solid #c8913a;
+        }
+
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .process-step {
+            text-align: center;
+        }
+
+        .step-number {
+            font-family: 'Fjalla One', sans-serif;
+            font-size: 48px;
+            font-weight: 400;
+            color: #c8913a;
+            margin-bottom: 15px;
+        }
+
+        .process-step h3 {
+            font-family: 'Fjalla One', sans-serif;
+            font-size: 20px;
+            color: #e8dcc8;
+            margin-bottom: 12px;
+            font-weight: 400;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .process-step p {
+            color: #bbb;
+            font-size: 14px;
+        }
+
+        .contact-section {
+            background: linear-gradient(135deg, #3a2416 0%, #1a1008 100%);
+            color: #e8dcc8;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .contact-section h2 {
+            color: #c8913a;
+            margin-bottom: 30px;
+        }
+
+        .contact-info {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .contact-item {
+            margin-bottom: 20px;
+            font-size: 16px;
+        }
+
+        .contact-item a {
+            color: #c8913a;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background: #0f0a06;
+            color: #666;
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 12px;
+            border-top: 1px solid #2a1f15;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            nav {
+                display: none;
+            }
+
+            .trust-bar-container {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            section h2 {
+                font-size: 28px;
+            }
+
+            .fence-types-grid, .process-steps {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="demo-banner">
+        🪵 WEBSITE PREVIEW — Claim your site for $149 | Contact <a href="mailto:morgan@skystonedigital.com">morgan@skystonedigital.com</a>
+    </div>
+
+    <header>
+        <div class="header-container">
+            <div class="logo">Savannah Fence Pros</div>
+            <nav>
+                <a href="#fences">Fence Types</a>
+                <a href="#process">Process</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-container">
+            <h1>YOUR PROPERTY. YOUR BOUNDARIES.</h1>
+            <div class="hero-badge">Savannah's Fence Installation Specialists</div>
+            <p>Professional fence installation and repair for residential and commercial properties</p>
+            <button class="cta-button">Get Your Free Estimate</button>
+        </div>
+    </section>
+
+    <div class="trust-bar">
+        <div class="trust-bar-container">
+            <div class="trust-item">
+                All Fence Types
+                <span class="trust-item-label">Complete Solutions</span>
+            </div>
+            <div class="trust-item">
+                Free Estimates
+                <span class="trust-item-label">No Obligation</span>
+            </div>
+            <div class="trust-item">
+                Local
+                <span class="trust-item-label">Savannah Based</span>
+            </div>
+            <div class="trust-item">
+                5★ Rated
+                <span class="trust-item-label">Quality Work</span>
+            </div>
+        </div>
+    </div>
+
+    <section id="fences">
+        <h2>Fence Types</h2>
+        <div class="fence-types-grid">
+            <div class="fence-card">
+                <h3>Wood Fencing</h3>
+                <p>Classic and durable wood fencing in various styles and finishes</p>
+            </div>
+            <div class="fence-card">
+                <h3>Vinyl/PVC</h3>
+                <p>Low-maintenance vinyl fencing that lasts for decades</p>
+            </div>
+            <div class="fence-card">
+                <h3>Chain Link</h3>
+                <p>Affordable and durable chain link fencing options</p>
+            </div>
+            <div class="fence-card">
+                <h3>Privacy Fence</h3>
+                <p>Complete privacy solutions for residential properties</p>
+            </div>
+            <div class="fence-card">
+                <h3>Aluminum</h3>
+                <p>Lightweight and rust-resistant aluminum fencing</p>
+            </div>
+            <div class="fence-card">
+                <h3>Fence Repair</h3>
+                <p>Expert repair services for all fence types and brands</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="process-section" id="process">
+        <h2>Our Process</h2>
+        <div class="process-steps">
+            <div class="process-step">
+                <div class="step-number">1</div>
+                <h3>Free Estimate</h3>
+                <p>We visit your property and provide a detailed, no-obligation estimate</p>
+            </div>
+            <div class="process-step">
+                <div class="step-number">2</div>
+                <h3>You Choose</h3>
+                <p>Select your fence type, style, and materials with our expert guidance</p>
+            </div>
+            <div class="process-step">
+                <div class="step-number">3</div>
+                <h3>We Install</h3>
+                <p>Professional installation with attention to every detail</p>
+            </div>
+            <div class="process-step">
+                <div class="step-number">4</div>
+                <h3>Done Right</h3>
+                <p>Inspect your new fence and enjoy your improved property boundaries</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <h2>Let's Build Your Fence</h2>
+        <div class="contact-info">
+            <div class="contact-item">
+                <strong>Email:</strong> <a href="mailto:savannahfencepros@gmail.com">savannahfencepros@gmail.com</a>
+            </div>
+            <div class="contact-item">
+                <strong>Service Area:</strong> Savannah, GA & Surrounding
+            </div>
+            <div class="contact-item">
+                <strong>Estimates:</strong> Always Free
+            </div>
+            <div class="contact-item" style="margin-top: 30px;">
+                <button class="cta-button">Request Your Estimate</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Savannah Fence Pros. All rights reserved.</p>
+    </footer>
+</body>
+</html>
